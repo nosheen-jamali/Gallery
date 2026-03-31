@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1><i><u><h1>Gallery</h1></u></i></h1>
+
+<!-- Filter Buttons -->
+<div class="filters">
+<button onclick="filterImages('all')">All</button>
+<button onclick="filterImages('education')">Education</button>
+<button onclick="filterImages('car')">Car</button>
+<button onclick="filterImages('animal')">Animal</button>
+</div>
+
+<div class="gallery">
+
+<!-- Education -->
+<img src="./New folder/education-1.jpg" class="gallery-img education" onclick="openLightbox(this)">
+<img src="./New folder/education-2.jpg" class="gallery-img education" onclick="openLightbox(this)">
+<img src=".\New folder\education-3.jpg" class="gallery-img education" onclick="openLightbox(this)">
+<img src=".\New folder\education-4.jpg" class="gallery-img education" onclick="openLightbox(this)">
+<img src=".\New folder\education-5.jpg" class="gallery-img education" onclick="openLightbox(this)">
+
+<!-- Car -->
+<img src=".\New folder\car-1.jpg" class="gallery-img car" onclick="openLightbox(this)">
+<img src=".\New folder\car-2.jpg" class="gallery-img car" onclick="openLightbox(this)">
+<img src=".\New folder\car-3.jpg" class="gallery-img car" onclick="openLightbox(this)">
+<img src=".\New folder\car-4.jpg" class="gallery-img car" onclick="openLightbox(this)">
+<img src=".\New folder\car-5.jpg" class="gallery-img car" onclick="openLightbox(this)">
+
+<!-- Animal -->
+<img src=".\New folder\animal-1.jpg" class="gallery-img animal" onclick="openLightbox(this)">
+<img src=".\New folder\animal-2.jpg" class="gallery-img animal" onclick="openLightbox(this)">
+<img src=".\New folder\animal-3.jpg" class="gallery-img animal" onclick="openLightbox(this)">
+<img src=".\New folder\animal-4.jpg" class="gallery-img animal" onclick="openLightbox(this)">
+<img src=".\New folder\animal-5.jpg" class="gallery-img animal" onclick="openLightbox(this)">
+
+</div>
+<!-- Lightbox -->
+<div id="lightbox">
+
+<span class="close" onclick="closeLightbox()">×</span>
+
+<button class="prev" onclick="changeImage(-1)">❮</button>
+
+<img id="lightbox-img">
+
+<button class="next" onclick="changeImage(1)">❯</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
